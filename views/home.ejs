@@ -1,0 +1,153 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home page</title>
+</head>
+<body>
+    <h1>Welcome to the <%=title%> of the blog</h1>
+
+    <p>This is the wibsite used to post about the experience of the blog <br> 
+        and read about the experience of the other's blog</p>
+
+    <div>
+        <p>Welcome to a space where stories come alive. Post your experiences, read others, and connect with people through the power of words.</p>
+        <p>Your journey matters. Share it here and explore the experiences of others from all walks of life.</p>
+        <p>More than blogs — this is a community of voices, memories, and lessons waiting to be discovered.</p>
+    </div>
+
+    <div>
+        <a href="/postBlog"><button>post blog</button></a>       
+        <a href="/viewBlog"><button>see blogs</button></a>
+    </div>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <style>
+    /* Reset + Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #0d0d0d, #1a001a, #2e004f);
+      color: #e6e6ff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    /* Heading Animation */
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      color: #bb86fc;
+      text-shadow: 0 0 15px #7a00ff, 0 0 30px #bb86fc;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      line-height: 1.6;
+      color: #d9d9ff;
+    }
+
+    div {
+      max-width: 800px;
+    }
+
+    /* Buttons */
+    .btn-container {
+      margin-top: 2rem;
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    button {
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #7a00ff, #bb86fc);
+      color: white;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    button:hover {
+      transform: translateY(-5px) scale(1.05);
+      box-shadow: 0 0 20px #bb86fc, 0 0 40px #7a00ff;
+    }
+
+    /* Animations */
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 10px #7a00ff, 0 0 20px #bb86fc;
+      }
+      to {
+        text-shadow: 0 0 20px #bb86fc, 0 0 40px #7a00ff;
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2rem;
+      }
+      p {
+        font-size: 1rem;
+      }
+      button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to the <%= title %> of the Blog</h1>
+
+  <p>This is the website used to post your own blog experiences  
+     and to read about the experiences of others.</p>
+
+  <div>
+    <p>✨ Welcome to a space where stories come alive. Post your experiences, read others, and connect with people through the power of words.</p>
+    <p>💡 Your journey matters. Share it here and explore the experiences of others from all walks of life.</p>
+    <p>🌍 More than blogs — this is a community of voices, memories, and lessons waiting to be discovered.</p>
+  </div>
+
+  <div class="btn-container">
+    <a href="/postBlog"><button>✍️ Post Blog</button></a>       
+    <a href="/viewBlog"><button>📖 See Blogs</button></a>
+  </div>
+</body>
+</html>
